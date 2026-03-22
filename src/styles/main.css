@@ -1,0 +1,54 @@
+body {
+  height: 100vh;
+  background-color: hsl(218, 23%, 16%);
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  padding: 20px;
+  font-family: Manrope;
+}
+
+.main {
+  background-color: hsl(217, 19%, 24%);
+  border-radius: 10px;
+  padding: 20px 25px;
+  text-align: center;
+  max-width: 500px;
+}
+
+.main .advice-num {
+  color: hsl(150, 100%, 66%);
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+.main .advice {
+  color: white;
+  font-size: 28px;
+}
+
+.main .dice-div {
+  margin: auto;
+  margin-top: 20px;
+  margin-bottom: -40px;
+  background-color: hsl(150, 100%, 66%);
+  width: fit-content;
+  height: fit-content;
+  padding: 10px;
+  padding-bottom: 5px;
+  border-radius: 50%;
+}
+
+.main .dice-div .dice {
+  width: 20px;
+  height: 20px;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.main .dice-div:hover {
+  box-shadow: 0px 0px 10px hsl(150, 100%, 66%);
+}
+
+.main .dice-div .dice.rotated {
+  transform: rotate(180deg);
+}
