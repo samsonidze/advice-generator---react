@@ -32,10 +32,10 @@ export default function AdviceGenerator() {
     "For every complex problem there is an answer that is clear, simple, and wrong.",
   );
   const [adviceId, setAdviceId] = useState("65");
-  const [loading, setLoading] = useState(false); // NEW: loading state
+  const [loading, setLoading] = useState(false);
 
   async function getAdvice() {
-    setLoading(true); // start loading
+    setLoading(true);
     try {
       const res = await fetch("https://api.adviceslip.com/advice");
       const data = await res.json();
@@ -46,7 +46,7 @@ export default function AdviceGenerator() {
       setAdvice("Oops! Could not fetch advice. Try again.");
       setAdviceId("-");
     } finally {
-      setLoading(false); // stop loading
+      setLoading(false);
     }
   }
 
